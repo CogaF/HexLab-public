@@ -5,8 +5,7 @@ It edits files of any size without loading them: changes are kept apart from the
 you save, with unlimited undo and redo.
 
 Copyright (C) 2026 Coga Fation. Proprietary software (Student free on verified institution
-e-mail; Pro Individual and Pro Company paid; no trial) - see [LICENSE.md](LICENSE.md) and
-[docs/PRICING.md](docs/PRICING.md).
+e-mail; Pro Individual and Pro Company paid; no trial)
 
 ## Status
 
