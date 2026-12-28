@@ -7,18 +7,6 @@ you save, with unlimited undo and redo.
 Copyright (C) 2026 Coga Fation. Proprietary software (Student free on verified institution
 e-mail; Pro Individual and Pro Company paid; no trial)
 
-## Status
-
-| Phase | Content | State |
-|---|---|---|
-| 1 - core | editor, search/replace, inspector, checksums, import/export, compare, split/join, shredder | **done** |
-| 2 - raw disks | physical drives and partitions (MBR/GPT), read-only by default, unlock to write | **done** |
-| 3 - process memory | view/edit process memory, search all processes, physical RAM (Linux) | **done** (physical RAM written, not tested) |
-| 3 - analyser | static "suspicious code" scan (PE / ELF / scripts / Office / PDF, entropy, W+X, packing, IOC strings, embedded executables) - not a signature scanner | **done** |
-| 3 - walkthrough | interactive, threaded teaching tour of a file: step-by-step story with an x86 / x86-64 disassembly (Zydis) of the entry point; lists the imported library functions (names + one-line descriptions) and follows the code into main and the functions it calls (names from symbols and imports); debugger-style instruction list with Step Into/Back, a pseudo-C meaning per instruction and a byte-by-byte decoding (prefix, REX, opcode, ModRM, SIB, displacement, immediate, branch offset) | **done** |
-
-
-## Features (phase 1)
 
 - **Files of any size**: a piece table over the original file; only the visible rows are read.
   Insert, overwrite and delete; unlimited undo/redo (Replace All is one step); in-place saving
