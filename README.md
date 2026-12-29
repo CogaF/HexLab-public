@@ -4,7 +4,7 @@ A  hex editor for Windows, written in C++20 with wxWidgets 3.3.3.
 It edits files of any size without loading them: changes are kept apart from the original until
 you save, with unlimited undo and redo.
 
-Copyright (C) 2026 Coga Fation. Proprietary software (Student free on verified institution
+Copyright (C) 2026 Coga Fation ([mail](mailto:cogaf.git@gmail.com)) . Proprietary software (Student free on verified institution
 e-mail; Pro Individual and Pro Company paid; no trial)
 
 
